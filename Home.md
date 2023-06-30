@@ -4,7 +4,7 @@ Here you will find details for the config of this plugin.
 First of all, English is not my native language, so, you will probabbly find grammar mistakes here, I am sorry for that.
 
 ## Configuration section
-### config.yml
+### [config.yml](https://github.com/AnonymousDr/MobMoney/wiki/Config.yml)
 ### mobs.yml
 ### strikeSystem.yml
 
