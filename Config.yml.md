@@ -24,7 +24,7 @@ Maximum number of entities that you can get money from in the specified time.
 This defines the amount to seconds to pass to reset the timer.
 ***
 ## dailyLimit
-This defines the maximum amount of money to get every server session. The only way to reset this by the moment, is to restart the server.
+This defines the maximum amount of money. Every amount it's saved and the data will expire after 24 hours, allowing to get more money.
 ***
 ## defaultAnimations
 You can see more information about animations here:
