@@ -26,7 +26,7 @@ This defines the amount to seconds to pass to reset the timer.
 ## dailyLimit
 This defines the maximum amount of money to get every server session. The only way to reset this by the moment, is to restart the server.
 ***
-## Animations
+## defaultAnimations
 You can see more information about animations here:
 ***
 ## Hooks
