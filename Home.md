@@ -5,7 +5,7 @@ First of all, English is not my native language, so, you will probabbly find gra
 
 ## Configuration section
 ### [config.yml](https://github.com/AnonymousDr/MobMoney/wiki/Config.yml)
-### mobs.yml
+### [mobs.yml](https://github.com/AnonymousDr/MobMoney/wiki/Mobs.yml)
 ### strikeSystem.yml
 ### Animations
 
