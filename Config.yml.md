@@ -32,7 +32,7 @@ You can see more information about animations here:
 # Hooks
 This plugin has soft-depends with other plugins, you can disable this connections here. If it's enabled and the plugin it's not found, will act as if it were disabled in the config.
 
-## Sample
+# Sample
 ```yml
 notificationsInActionBar: true
 disabledWorlds: []
