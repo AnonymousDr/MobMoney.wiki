@@ -23,16 +23,16 @@ Maximum number of entities that you can get money from in the specified time.
 ### resetTimeInSeconds
 This defines the amount to seconds to pass to reset the timer.
 ***
-# dailyLimit
+## dailyLimit
 This defines the maximum amount of money to get every server session. The only way to reset this by the moment, is to restart the server.
 ***
-# Animations
+## Animations
 You can see more information about animations here:
 ***
-# Hooks
+## Hooks
 This plugin has soft-depends with other plugins, you can disable this connections here. If it's enabled and the plugin it's not found, will act as if it were disabled in the config.
 
-# Sample
+## Sample
 ```yml
 notificationsInActionBar: true
 disabledWorlds: []
