@@ -11,4 +11,4 @@ First of all, English is not my native language, so, you will probabbly find gra
 
 ## Support section
 You will find support in our official Discord Server, I will be available to help you quickly if you need some help with something in English or Spanish.
-https://github.com/AnonymousDr/MobMoney
+https://discord.gg/J7Ze4A54K7
