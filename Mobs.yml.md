@@ -62,7 +62,7 @@ entities:
   zombie:
     money: 2
     name: zombie
-    animations:
+    animations: # This overrides default animation
       sampleAnimation:
         animation: DROP_COINS
         format: '&2$&a%value%'
@@ -71,10 +71,18 @@ entities:
         - GOLD_NUGGET
         order: RANDOM
         recollectableByEveryone: false
-        autoPickUpInTicks: 20
+        autoPickUpInTicks: 0
         pickUpToPay: true
         silentMessageOnKill: true
         messageOnPickUp: '&aYou''ve got &9%money%&a for killing &6%entity%&a!'
+  villager:
+    money: -1
+    name: villager
+    negativeValues: true
+    customMessageOnKill: '&cWhy!?!?? You''ve killed a %entity% and now you pay %rewardAbs%'
+    animations:
+      disablingAnimations:
+        enabled: false # This overrides default animation, and disables all animations.
   player:
     withdrawMoney: true
     affectMultiplier: false
@@ -92,9 +100,6 @@ entities:
   husk:
     money: 0
     name: husk
-  zombie_villager:
-    money: 0
-    name: zombie_villager
   skeleton_horse:
     money: 0
     name: skeleton_horse
@@ -218,7 +223,7 @@ entities:
   parrot:
     money: 0
     name: parrot
-  villager:
+  zombie_villager:
     money: 0
     name: villager
   turtle:
@@ -311,11 +316,6 @@ entities:
   sniffer:
     money: 0
     name: sniffer
-  player:
-    withdrawMoney: true
-    affectMultiplier: false
-    money: 0
-    name: player
 general:
   payEntitiesSpawnedBy:
     natural: true
