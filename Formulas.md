@@ -1,1 +1,37 @@
-List of formulas availables (in construction)
+# List of most important functions
+- [random](https://github.com/AnonymousDr/MobMoney/wiki/Formulas#random)(...)
+- [abs](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#abs-double-)(x)
+- [ceil](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#ceil-double-)(x)
+- [floor](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#floor-double-)(x)
+- [min](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#min-double-double-)(x,y)
+- [max](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#max-double-double-)(x,y)
+- [decode](https://www.oracletutorial.com/oracle-comparison-functions/oracle-decode/)(a,b,c,...)
+- [pow](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#pow-double-double-)(b,e)
+- [sqrt](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#sqrt-double-)(x)
+## Other functions 
+- [sin](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#sin-double-)(x)
+- [cos](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#cos-double-)(x)
+- [tan](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#tan-double-)(x)
+- [asin](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#asin-double-)(x)
+- [acos](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#acos-double-)(x)
+- [atan](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#atan-double-)(x)
+- [sinh](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#sinh-double-)(x)
+- [cosh](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#cosh-double-)(x)
+- [tanh](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#tanh-double-)(x)
+- [log](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#log-double-)(x)
+- [log1p](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#log1p-double-)(x)
+- [log10](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#log10-double-)(x)
+- [log2(x)](https://www.w3schools.com/python/ref_math_log2.asp)
+- [cbrt](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#cbrt-double-)(x)
+- [exp](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#exp-double-)(x)
+- [expm1](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#expm1-double-)(x)
+- [signum](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#signum-double-)(x)
+- [pi](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#PI)()
+- [e](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#E)()
+## Random
+### random()
+Will return a real number between 0 and 1.
+### random(x)
+Will return a real number between 0 and x.
+### random(x,y)
+Will return a real number between x and y.
