@@ -34,7 +34,8 @@ By default, not shown and it's null. If is set, when a player kills the entity, 
 
 Parameters available:
 - %entity%: Name of the killed entity. Here will show the [name parameter](https://github.com/AnonymousDr/MobMoney/wiki/Mobs.yml#name).
-- %reward%: The amount to money to give to the user.
+- %reward%: The amount of money to give to the user formmated according to your Economy plugin.
+- %rewardAbs%: The absolute amount of money to gove to the user, according to your Economy plugin. By absolute amount, it means that if the amount is negative, will show a positive amount (will remove the '-').
 ### withdrawMoney
 This parameters is only available for the entity type [PLAYER](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html#PLAYER).
 
