@@ -24,7 +24,7 @@ Parameters availables:
 ### animations
 This parameter is optional and not showed by default. You can detail some animations here.
 
-Click here to see more information.
+[Click here to see more information](https://github.com/AnonymousDr/MobMoney/wiki/Animations).
 
 ### negativeValues
 By default, not shown and it's false. If is set to true, negative values will be allowed. Otherwise, the minimum amount to give will be 0.
