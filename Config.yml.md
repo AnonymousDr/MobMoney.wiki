@@ -27,6 +27,7 @@ This defines the amount to seconds to pass to reset the timer.
 This defines the maximum amount of money. Every amount it's saved and the data will expire after 24 hours, allowing to get more money.
 ***
 ## defaultAnimations
+The animations to show for the entities with no animations configured.
 You can see more information about animations [clicking here](https://github.com/AnonymousDr/MobMoney/wiki/Animations).
 ***
 ## Hooks
