@@ -24,6 +24,16 @@ Parameters availables:
 ### animations
 This parameter is optional and not showed by default. You can detail some animations here.
 
+### negativeValues
+By default, not shown and it's false. If is set to true, negative values will be allowed. Otherwise, the minimum amount to give will be 0.
+
+### customMessageOnKill
+By default, not shown and it's null. If is set, when a player kills the entity, will show this custom message instead the message setted in the lang file.
+
+Parameters available:
+- %entity%: Name of the killed entity. Here will show the [name parameter](https://github.com/AnonymousDr/MobMoney/wiki/Mobs.yml#name).
+- %reward%: The amount to money to give to the user.
+
 Click here to see more information.
 ### withdrawMoney
 This parameters is only available for the entity type [PLAYER](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html#PLAYER).
