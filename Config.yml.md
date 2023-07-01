@@ -27,7 +27,7 @@ This defines the amount to seconds to pass to reset the timer.
 This defines the maximum amount of money. Every amount it's saved and the data will expire after 24 hours, allowing to get more money.
 ***
 ## defaultAnimations
-You can see more information about animations here:
+You can see more information about animations [clicking here](https://github.com/AnonymousDr/MobMoney/wiki/Animations).
 ***
 ## Hooks
 This plugin has soft-depends with other plugins, you can disable this connections here. If it's enabled and the plugin it's not found, will act as if it were disabled in the config.
