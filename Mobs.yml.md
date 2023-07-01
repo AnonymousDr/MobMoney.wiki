@@ -57,7 +57,7 @@ entities:
     name: creeper
     minDamage: maxHealth/4
   skeleton:
-    money: 'min(1, damage/3)'
+    money: min(1, damage/3)
     name: skeleton
   zombie:
     money: 2
@@ -78,7 +78,7 @@ entities:
   player:
     withdrawMoney: true
     affectMultiplier: false
-    money: 'min(0.2*money, 30)' # Give the 20% of the victim's money, up to $30 
+    money: min(0.2*money, 30) # Give the 20% of the victim's money, up to $30 
     name: player
   elder_guardian:
     money: 0
