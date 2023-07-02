@@ -14,6 +14,8 @@ Parameters availables:
 [Click here to see all the available formulas.](https://github.com/AnonymousDr/MobMoney/wiki/Formulas)
 ### name
 Name of the entity to display. You can set colors here.
+### whenSpawnedBy
+Define a list of other amounts to give to the player when the entity has another spawn reason. You can see the [full list of spawn reasons here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html).
 ### minDamage
 This field is optional and not showed by default. Here goes the required damage dealt to the entity to give money. Formulas are allowed.
 
@@ -88,6 +90,11 @@ entities:
     affectMultiplier: false
     money: min(0.2*money, 30) # Give the 20% of the victim's money, up to $30 
     name: player
+  witch:
+    money: 1
+    name: witch
+    whenSpawnedBy:
+      LIGHTNING: 10
   elder_guardian:
     money: 0
     name: elder_guardian
@@ -166,9 +173,6 @@ entities:
   bat:
     money: 0
     name: bat
-  witch:
-    money: 0
-    name: witch
   endermite:
     money: 0
     name: endermite
