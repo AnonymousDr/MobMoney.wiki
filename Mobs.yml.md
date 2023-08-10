@@ -16,6 +16,7 @@ Parameters availables:
 Name of the entity to display. You can set colors here.
 ### whenSpawnedBy
 **[!] PAPER IS REQUIRED TO MAKE THIS TO WORK!**
+
 Define a list of other amounts to give to the player when the entity has another spawn reason. You can see the [full list of spawn reasons here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html).
 ### minDamage
 This field is optional and not showed by default. Here goes the required damage dealt to the entity to give money. Formulas are allowed.
@@ -52,6 +53,7 @@ If false, the multipliers given by permissions or from the strike system won't a
 ***
 ## payEntitiesSpawnedBy
 **[!] PAPER IS REQUIRED TO MAKE THIS TO WORK!**
+
 Here you can see a full list of spawn reasons, all reasons are enabled by default, but you can set to false to disable this. [Click here to see the full list with descriptions](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html).
 ## Sample
 ```yml 
