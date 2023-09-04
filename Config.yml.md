@@ -21,7 +21,7 @@ This limits the amount of entities that you can get money from by the time.
 ### maxKills
 Maximum number of entities that you can get money from in the specified time.
 ### resetTimeInSeconds
-This defines the amount to seconds to pass to reset the timer.
+This defines the amount of seconds to pass to reset the timer.
 ***
 ## dailyLimit
 This defines the maximum amount of money. Every amount it's saved and the data will expire after 24 hours, allowing to get more money.
