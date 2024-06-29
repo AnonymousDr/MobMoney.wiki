@@ -9,6 +9,7 @@ Parameters availables:
 - damage: Amount of damage dealt by the killer to the entity
 - LMlevel: Level of the entity according to [LevelledMobs](https://www.spigotmc.org/resources/levelledmobs.74304/)
 - MMlevel: Level of the entity according to [MythicMobs](https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-free-version-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/)
+- AuraMobsLevel: Level of the entity according to [AuraMobs](https://www.spigotmc.org/resources/auramobs-a-mob-levels-add-on-for-auraskills.94168/)
 - money: Amount of money of the victim. This parameters only works for the entity type [PLAYER](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html#PLAYER)
 
 [Click here to see all the available formulas.](https://github.com/AnonymousDr/MobMoney/wiki/Formulas)
